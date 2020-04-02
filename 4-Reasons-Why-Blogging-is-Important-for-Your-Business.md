@@ -20,7 +20,7 @@ Keywords and topics on your website are a significant way in which Google (and o
 
 **Position your brand as an industry leader:**
 Well written articles demonstrate your company as an industry leader. By posting topics that resonate with your market and show your knowledge, you are marketing your skills for your business, service or product too.
-If you are a retailer, for example, [blog posting services](https://guesthike.com/) about your products. Your customers will get to know you as the knowledge source for the products they want.
+If you are a retailer, for example, [guest hike](https://guesthike.com/) about your products. Your customers will get to know you as the knowledge source for the products they want.
 If you are in B2B, post articulate, well-researched articles about your service. Become the hub or the place to be, for your industry.
 You are building trust, too. The more you can show that you are well-versed in your field, the more likely your consumer will trust you to supply what they need.
 Your customers additionally benefit from the learning you provide them.
